@@ -4,7 +4,7 @@
       "url": "https://webbrain.cloud/mcp",
       "auth": {
         "CLIENT_ID": "https://cursor.com/oauth/mcp-client.json",
-        "scopes": ["webbrain.read", "webbrain.run"]
+        "scopes": ["webbrain.read", "webbrain.run", "webbrain.workflows.write"]
       }
     }
   }

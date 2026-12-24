@@ -1,8 +1,8 @@
 {
   "name": "webbrain-cloud",
   "displayName": "WebBrain Cloud",
-  "version": "1.0.0",
-  "description": "Check a page in your cloud browser, replay saved browser workflows and inspect the outcome as you work on a change.",
+  "version": "1.1.0",
+  "description": "Save once. Replay in parallel. Check a release across 2–10 signed-in cloud browsers and compare what each account sees.",
   "author": { "name": "WebBrain" },
   "homepage": "https://webbrain.cloud/",
   "repository": "https://github.com/esokullu/webbrain-cloud-cursor",

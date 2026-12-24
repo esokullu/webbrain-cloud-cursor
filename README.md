@@ -1,6 +1,8 @@
 # WebBrain Cloud for Cursor
 
-Check your changes in a browser that stays signed in between tasks. Ask about a staging page, repeat a saved workflow or check the outcome of a run while you work in the editor.
+**Save once. Replay in parallel.**
+
+Import a workflow from the WebBrain browser extension into Cloud, or save the steps of a successful Cloud Act task as a named workflow. Replay it on 2–10 independent, ready cloud browsers in parallel to compare the same check across test accounts. Ask one question about all the active tabs while you work on the change.
 
 ## Install in the desktop editor
 
@@ -21,13 +23,16 @@ Restart the editor or use **Developer: Reload Window**. Look for WebBrain Cloud 
 2. Enable the WebBrain Cloud connector under Customize. Sign in to WebBrain Cloud through OAuth and review the requested permissions. The plugin includes a public client ID. You do not need a local server or API key.
 3. Give the agent the browser's name and the exact check you want to make. The connector reads the active tab in that cloud browser. A local editor preview must be reachable from that browser before you can check it.
 
-## Try a check
+## Check a release across two roles
 
-- “Which of my WebBrain Cloud browsers are ready?”
-- “Read the staging browser's current page. What does the button under the search box say?”
-- “List my saved workflows and tell me which ones take no inputs.”
+1. Prepare a browser named Admin and another named Viewer. Open your staging site in both.
+2. “Save my successful Cloud Act run `<run_id>` as Open reports.”
+3. “Show the starting page and inputs for Open reports. Wait for my confirmation before replaying it in Admin and Viewer.”
+4. “Once both runs finish, check whether each page shows an Export button. Leave both pages unchanged.”
 
-To repeat an existing workflow, open its starting page and specify the workflow, browser and intended change. Review any confirmation carefully. If the page has changed, WebBrain may use model-guided recovery. Check the resulting page before relying on a successful run status.
+The original browser must still have the task trace. To save a workflow, grant `webbrain.read` and `webbrain.workflows.write`. Reconnect if your existing authorization lacks the new permission. Questions and replays use `webbrain.read` and `webbrain.run`.
+
+Supply separate inputs when the workflow needs different values for each role. If the page has changed, WebBrain may use model-guided recovery. Check the result for each browser, including any that could not start. Never retry the whole group automatically.
 
 ## Controls and privacy
 
