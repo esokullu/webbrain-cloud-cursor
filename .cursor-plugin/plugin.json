@@ -1,0 +1,13 @@
+{
+  "name": "webbrain-cloud",
+  "displayName": "WebBrain Cloud",
+  "version": "1.0.0",
+  "description": "Check a page in your cloud browser, replay saved browser workflows and inspect the outcome as you work on a change.",
+  "author": { "name": "WebBrain" },
+  "homepage": "https://webbrain.cloud/",
+  "repository": "https://github.com/esokullu/webbrain-cloud-cursor",
+  "license": "MIT",
+  "keywords": ["browser", "automation", "staging", "testing", "workflows"],
+  "logo": "assets/webbrain-logo.png",
+  "mcpServers": "mcp.json"
+}
